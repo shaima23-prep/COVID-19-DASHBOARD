@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+  footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #212529;
+      color: white;
+    }
+</style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Global Health Dashboard</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="data.html">Data Table</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="charts.html">Charts</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header class="py-5 text center bg-light mb-5">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Track COVID-19 Trends Across the World</h1>
+          <p class="lead">Explore real-time health statistics across all countries.  
+    View COVID-19 cases, deaths, and trends through interactive tables and charts.</p>
+    </div>
+    <div class="row text-center" id="summaryCards">
+  <div class="col-md-3 mb-3">
+    <div class="card shadow-sm p-3">
+      <h5>Total Cases</h5>
+      <h3 id="totalCases">...</h3>
+    </div>
+  </div>
+
+  <div class="col-md-3 mb-3">
+    <div class="card shadow-sm p-3">
+      <h5>Total Deaths</h5>
+      <h3 id="totalDeaths">...</h3>
+    </div>
+  </div>
+
+  <div class="col-md-3 mb-3">
+    <div class="card shadow-sm p-3">
+      <h5>Total Recovered</h5>
+      <h3 id="totalRecovered">...</h3>
+    </div>
+  </div>
+
+  <div class="col-md-3 mb-3">
+    <div class="card shadow-sm p-3">
+      <h5>Countries</h5>
+      <h3 id="totalCountries">...</h3>
+    </div>
+  </div>
+</div>
+<style>
+  #world-map { height: 400px; width: 100%; margin-top: 20px; }
+</style>
+</head>
+<body>
+
+<h2>Global COVID-19 Cases</h2>
+<div id="world-map"></div>
+
+
+    
+
+
+</header>
+
+
+
+
+
+
+
+
+<script src="js/homeStats.js"></script>
+
+<script src="js/api.js"></script>
+<footer>
+  <p>© 2026 COVID-19 Tracker | Stay safe, stay informed</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COVID-19 Dashboard</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <style>
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #212529;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div id="navbar"></div>
+
+<script>
+  $("#navbar").load("navbar.html");
+</script>
+
+<!-- CONTENT -->
+<div class="container mt-5">
+
+  <h2>Top 10 COVID-19 Cases</h2>
+  <canvas id="casesChart" class="mb-5"></canvas>
+
+  <h2>Top 10 COVID-19 Deaths</h2>
+  <canvas id="deathsChart" class="mb-5"></canvas>
+
+  <h2>Top 10 Countries by Death Rate</h2>
+  <canvas id="deathRateChart" class="mb-5"></canvas>
+
+
+
+  <p id="loading" class="text-center"></p>
+
+</div>
+
+<footer>
+  <p>© 2026 COVID-19 Dashboard | Stay safe</p>
+</footer>
+
+<script src="js/charts.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
